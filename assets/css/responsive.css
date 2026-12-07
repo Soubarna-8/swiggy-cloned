@@ -255,6 +255,10 @@
     flex: 1 0 85vw;
   }
 
+  .resturants {
+    overflow-y: hidden;
+  }
+
   .resturant-photo {
     height: 50%;
   }
